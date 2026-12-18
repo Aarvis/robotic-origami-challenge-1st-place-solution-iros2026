@@ -1,0 +1,6 @@
+# Dataset converter only. GPU components use their own environments/lockfiles.
+# Install FFmpeg and ffprobe separately and make them available on PATH.
+numpy
+pandas
+pyarrow
+tqdm
